@@ -1,6 +1,6 @@
-# Getting Started with Create React App
+# Getting Started with Nurislom
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project is available on github [Create React App](https://github.com/nnniyazbayev/matematikachi.git).
 
 ## Available Scripts
 
