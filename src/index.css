@@ -1,14 +1,15 @@
 * {
   margin: 0;
   padding: 0;
+  font-family: "Inter", sans-serif;
 }
 
 :root{
-  --color-primary: #2563EB;
-  --color-secondary: #06B6D4;
+  --color-primary: #68c5da;
+  --color-secondary: #F8FAFC;
   --color-success: #22C55E;
   --color-warning: #F59E0B;
   --color-danger: #EF4444;
-  --color-background: #F8FAFC;
-  --color-text: #1E293B;
+  --color-text: #242f41;
+  --padding: 0 130px;
 }

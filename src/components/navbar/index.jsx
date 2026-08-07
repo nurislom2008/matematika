@@ -1,0 +1,38 @@
+import React from "react";
+import { Outlet, useNavigate } from "react-router-dom";
+import { Container, Wrapper, Section, Logo, Link, Main } from "./style";
+import LogoImg from "../../assets/img/logo.png";
+import { navbar} from "../../utils/navbar";
+import Button from "../button";
+
+export const Navbar = () => {
+    const navigate = useNavigate();
+    return (
+        <Container>
+                <Main>
+                    <Wrapper>
+                    <Section onClick={() => navigate("/home") } logo>
+                        <Logo src={LogoImg} alt="Logo" />
+                    </Section>
+                    <Section>
+                        {
+                            navbar.map(({id, name, path}) => {
+                                return (
+                                    <Link className={({isActive}) => isActive && `active`} key={id} to={path}>
+                                        {name}
+                                    </Link>
+                                );
+                            })  
+                        }
+                    </Section>
+                    <Section>
+                        <Button>Sign in</Button>
+                    </Section>
+                </Wrapper>
+                </Main>
+            <Outlet />
+        </Container>
+    );
+}
+
+export default Navbar;

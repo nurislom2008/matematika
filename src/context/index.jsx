@@ -1,12 +1,11 @@
-import {CreateContext } from "react";
+import TestsProvider from "./tests";
 
-const Root = CreateContext();
 
 const RootContext = ({children}) => {
     return (
-        <Root.Provider>
+        <TestsProvider>
             {children}
-        </Root.Provider>
+        </TestsProvider>
     )
 }
 
