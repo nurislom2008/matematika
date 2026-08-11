@@ -1,9 +1,15 @@
 import React from "react";
-import { Container } from "./style";
 
-export const Home = () => {
-    return <Container>Home</Container>
-    
-}
+import Carousel from "../carousel";
+
+const Home = () => {
+  return (
+    <>
+      <Carousel />
+
+      {/* Keyingi sectionlar */}
+    </>
+  );
+};
 
 export default Home;

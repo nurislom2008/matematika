@@ -1,33 +1,29 @@
 import styled from "styled-components";
 
-export const Button = styled.button`
-  display: flex;
-  align-items: center;
-  justify-content: center;
+const Button = styled.button`
+  padding: 16px 33px;
 
-  height: 44px;
-  padding: 0 20px;
-
+  border-radius: 9px;
   border: none;
-  border-radius: 10px;
 
-  background-color: var(--color-secondary);
-  color: var(--color-text);
+  background: green;
+  color: var(--color-secondary);
 
-  font-family: "Inter", sans-serif;
-  font-size: 14px;
-  font-weight: 600;
+  font-family: inherit;
+  text-align: center;
 
   cursor: pointer;
 
-  transition: 0.2s ease;
+  transition: 0.4s;
 
   &:hover {
-    opacity: 0.9;
+    box-shadow: 7px 5px 56px -14px green;
   }
 
-  &:disabled {
-    opacity: 0.5;
-    cursor: not-allowed;
+  &:active {
+    transform: scale(0.97);
+    box-shadow: 7px 5px 56px -10px green;
   }
 `;
+
+export { Button };
