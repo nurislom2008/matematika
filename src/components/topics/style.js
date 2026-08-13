@@ -3,13 +3,14 @@ import styled from "styled-components";
 const Container = styled.div`
   width: 100%;
   max-width: 1200px;
+
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 
   gap: 24px;
 
   margin: 0 auto;
-  padding: 0 30px;
+  padding: 50px 30px;
 
   box-sizing: border-box;
 
@@ -23,8 +24,8 @@ const Container = styled.div`
   @media (max-width: 600px) {
     grid-template-columns: 1fr;
     gap: 16px;
-
     padding: 0 20px;
+  }
 `;
 
 const TopicCard = styled.div`
