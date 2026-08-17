@@ -1,6 +1,7 @@
 import { Swiper, SwiperSlide } from "swiper/react";
+import React from "react"
 import { Autoplay, Pagination } from "swiper/modules";
-
+import { useNavigate } from "react-router-dom";
 import "swiper/css";
 import "swiper/css/pagination";
 
@@ -40,8 +41,9 @@ const slides = [
     image: "https://www.uopeople.edu/wp-content/uploads/2022/06/How-to-Study-for-a-Math-Test-in-10-Easy-Ways-550x385.jpg.webp",
   },
 ];
-
+;
 const Carousel = () => {
+  const navigate = useNavigate()
   return (
     <CarouselWrapper>
       <Swiper
@@ -63,7 +65,7 @@ const Carousel = () => {
                   {slide.description}
                 </Description>
 
-                <Button>{slide.button}</Button>
+                <Button onClick={()=> navigate("/tests")}>{slide.button}</Button>
               </Content>
 
               <Image
